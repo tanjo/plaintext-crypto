@@ -1,0 +1,18 @@
+{
+  "name": "plaintext-crypto",
+  "description": "パスワードで平文をAES暗号化・復号できる（OpenSSL互換）",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.1.2"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0"
+  }
+}
